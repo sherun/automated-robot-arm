@@ -1,0 +1,21 @@
+# ─── Composer / Node / OS / IDE noise ──────────────────────────────────────
+/vendor/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+
+# Logs and temp files
+*.log
+storage/logs/*
+!storage/logs/.gitkeep
+
+# Sensitive flat files that sometimes get dropped next to the project root
+password.txt
+
+arduino_code.ino
+Arm-automated.pdf
